@@ -7,7 +7,7 @@ cd /usr/local/src && wget -qO- https://get.docker.com/ | sh
 sudo gpasswd -a $USER docker
 service docker restart
 ```
-##### if you using wsl dont forget add docker to sturtup
+> if you using wsl dont forget add docker to sturtup
 
 ```bash
 cat /etc/wsl.conf
